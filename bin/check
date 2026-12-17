@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# Quality checks: production build, link and image check (html-proofer), al-folio upgrade audit.
+#   bin/check              internal links, anchors and images only
+#   bin/check --external   also request every external link once (slower; LinkedIn is skipped
+#                          because it refuses automated requests)
+set -euo pipefail
+source "$(dirname "$0")/env.sh"
+"$(dirname "$0")/build"
+
+command -v htmlproofer >/dev/null || gem install html-proofer --no-document
+EXTERNAL=(--disable-external)
+[ "${1:-}" = "--external" ] && EXTERNAL=()
+htmlproofer _site \
+  "${EXTERNAL[@]}" \
+  --checks Links,Images,Scripts \
+  --ignore-urls '/^https?:\/\/(127\.0\.0\.1|localhost)/,/^https:\/\/www\.linkedin\.com\//' \
+  --swap-urls '^https\://steliosmouslech\.github\.io:' \
+  --no-enforce-https \
+  --allow-missing-href \
+  --no-check-external-hash
+
+bundle exec al-folio upgrade audit
+bundle exec al-folio upgrade overrides audit

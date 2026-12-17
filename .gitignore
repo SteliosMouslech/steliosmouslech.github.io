@@ -1,0 +1,17 @@
+_site
+.site-dev
+.bundle
+.DS_store
+.idea
+.jekyll-cache
+.jekyll-metadata
+.ruby-version
+.sass-cache
+.venv
+assets/libs/
+al-folio-upgrade-report.md
+node_modules/
+vendor
+
+# Machine-specific paths for bin/env.sh
+bin/env.local.sh

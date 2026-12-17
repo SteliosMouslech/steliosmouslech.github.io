@@ -1,0 +1,10 @@
+# Icons shown under the profile image on the homepage, in this order.
+# Rendered by the jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
+scholar_userid: 97OXrzcAAAAJ # Google Scholar
+github_username: SteliosMouslech
+cv_pdf: /assets/pdf/cv.pdf # the CV PDF
+linkedin_username: stylmouslech
+# Other links you can add back (one line each):
+# email: stylianos.mouslech@kuleuven.be
+# orcid_id: 0009-0002-7651-6639
+# work_url: https://www.kuleuven.be/wieiswie/en/person/00176365 # KU Leuven profile

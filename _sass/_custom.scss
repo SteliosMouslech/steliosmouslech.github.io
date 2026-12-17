@@ -1,0 +1,43 @@
+// Small additions to al-folio's default styles, loaded last by assets/css/main.scss.
+
+// Bold text (**...** in Markdown). The theme's body text is Roboto Light (300), so the
+// browser's default "bolder" only reaches 400 and looks like normal text.
+strong,
+b {
+  font-weight: 700;
+}
+
+// Your name in author lists: bold (the theme underlines it instead).
+.publications ol.bibliography li .author > em {
+  font-weight: 700;
+  border-bottom: none;
+}
+
+// Icons under the profile photo on the homepage: smaller than the theme's 4rem.
+.profile-social .contact-icons {
+  font-size: 2.5rem;
+}
+
+// Publication figures on wider screens: a wider thumbnail column (3/12 of the row instead of
+// 2/12) so that wide figures such as NeuroAtlas Figure 1 are easier to read. Tall figures are
+// capped in height, so they stay the size they had in the theme's narrower column.
+@media (min-width: 576px) {
+  .publications ol.bibliography li .row > .col-sm-2.abbr {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+
+  .publications ol.bibliography li img.preview {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: 7rem;
+    margin: 0 auto;
+  }
+}
+
+// Software cards: the GitHub icon next to the title, at the size of the title.
+.projects .card-title .fa-github {
+  margin-left: 0.35rem;
+  color: var(--global-theme-color);
+}

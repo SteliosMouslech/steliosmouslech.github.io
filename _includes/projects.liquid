@@ -1,0 +1,27 @@
+{% comment %}
+  The theme's project card, with the GitHub icon next to the title instead of below the text.
+  The icon is not a link of its own: the whole card already links to the repository.
+{% endcomment %}
+<div class="col">
+  <a href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}">
+    <div class="card h-100 hoverable">
+      {% if project.img %}
+        {%
+          include figure.liquid
+          loading="eager"
+          path=project.img
+          sizes = "250px"
+          alt="project thumbnail"
+          class="card-img-top"
+        %}
+      {% endif %}
+      <div class="card-body">
+        <h2 class="card-title">
+          {{ project.title }}
+          {% if project.github %}<i class="fa-brands fa-github" title="Code on GitHub"></i>{% endif %}
+        </h2>
+        <p class="card-text">{{ project.description }}</p>
+      </div>
+    </div>
+  </a>
+</div>

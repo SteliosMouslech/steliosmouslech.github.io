@@ -1,0 +1,6 @@
+# Optional links for co-authors in publication lists.
+# Key: surname in lower case without accents. Example:
+# "devos":
+#   - firstname: ["Maarten", "M."]
+#     url: https://example.org/
+{}

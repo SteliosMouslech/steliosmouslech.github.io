@@ -1,0 +1,4 @@
+# Optional links for venue labels (the `abbr` field in papers.bib). Example:
+# "NeurIPS":
+#   url: https://neurips.cc/
+{}
