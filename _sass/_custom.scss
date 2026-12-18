@@ -1,5 +1,17 @@
 // Small additions to al-folio's default styles, loaded last by assets/css/main.scss.
 
+// Accent colour: blue instead of the theme's purple (light mode) and cyan (dark mode). Both keep
+// a contrast of about 6:1 with the background.
+:root {
+  --global-theme-color: #0062c4;
+  --global-hover-color: #0062c4;
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #4da3ff;
+  --global-hover-color: #4da3ff;
+}
+
 // Bold text (**...** in Markdown). The theme's body text is Roboto Light (300), so the
 // browser's default "bolder" only reaches 400 and looks like normal text.
 strong,

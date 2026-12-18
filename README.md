@@ -100,7 +100,7 @@ directly, and `/cv/` forwards to it.
 
 ## Design
 
-The site uses al-folio's default look: white background, Roboto, purple accent (cyan in dark mode),
+The site uses al-folio's default look: white background, Roboto, blue accent (lighter blue in dark mode),
 light/dark toggle. Colours and fonts come from the theme gems. The few additions (icon size, a wider publication figure column on desktop) are in `_sass/_custom.scss`.
 
 Fonts and icon libraries are listed under `third_party_libraries` in `_config.yml` with
