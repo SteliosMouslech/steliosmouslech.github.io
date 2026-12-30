@@ -7,7 +7,7 @@ nav_order: 2
 description: >-
   My research is organised around three connected directions: understanding how the brain and body
   work, building machine learning methods that can handle the complexity of the signals they
-  produce, and turning these methods into tools that hold up in clinical practice.
+  produce, and turning these methods into tools that provide clinical benefit.
 ---
 
 <!-- The anchors {#neuroscience}, {#signals} and {#health} are linked from the homepage. -->
