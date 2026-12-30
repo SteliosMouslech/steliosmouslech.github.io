@@ -296,7 +296,6 @@ li,
 h1,
 h2,
 h3,
-h4,
 pre,
 code,
 input,
@@ -347,7 +346,7 @@ code {
   white-space: pre-wrap;
 }
 
-.well code,
+
 code {
   font-family: monospace, monospace;
   font-size: 11pt !important;
@@ -385,14 +384,4 @@ pre {
   -webkit-box-shadow: none;
   box-shadow: none;
   z-index: 10;
-}
-
-
-.well {
-  background-color: #e4e4e4;
-  border: 1px solid #e4e4e4;
-  color: #303030;
-  border-radius: 2px;
-  -webkit-box-shadow: none;
-  box-shadow: none;
 }
