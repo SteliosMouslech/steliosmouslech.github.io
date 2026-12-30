@@ -48,7 +48,6 @@ the comment in `bin/env.sh`). On a machine with Docker, `docker compose up` serv
 | What                                                  | File                                                          |
 | ----------------------------------------------------- | ------------------------------------------------------------- |
 | Subtitle, biography, homepage research list           | `_pages/about.md`                                             |
-| Research page text and its two related publications   | `_pages/research.md` (written by hand, not from the bib file) |
 | Publications                                          | `_bibliography/papers.bib`                                    |
 | CV                                                    | `assets/pdf/cv.pdf` (replace the file)                        |
 | Icons under the photo (Scholar, GitHub, CV, LinkedIn) | `_data/socials.yml`                                           |

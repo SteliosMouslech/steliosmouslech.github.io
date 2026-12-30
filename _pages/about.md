@@ -32,8 +32,8 @@ My research focuses on understanding how brain function changes with ageing and 
 
 More broadly, I’m fascinated by how much we can learn about the human body from the signals it produces. What excites me about recent advances in AI is the opportunity to better understand biological systems and discover new ways of measuring and monitoring human health.
 
-<h2><a href="{{ '/research/' | relative_url }}" style="color: inherit">Research interests</a></h2>
+## Research interests
 
-- **[AI for Neuroscience and Physiology]({{ '/research/#neuroscience' | relative_url }})**: Combining machine learning with our understanding of physiology to study biological systems, with a particular interest in brain function, sleep and ageing.
-- **[Machine Learning for Biomedical Signals]({{ '/research/#signals' | relative_url }})**: Exploring how we can design AI methods around the inherent complexity of biomedical signals. I’m particularly interested in how these methods can learn at scale, generalise across populations and adapt to individual physiology.
-- **[AI for Health and Clinical Translation]({{ '/research/#health' | relative_url }})**: Developing and evaluating AI methods for clinical diagnostics, digital biomarkers and personalised health monitoring.
+- **AI for Neuroscience and Physiology**: Combining machine learning with our understanding of physiology to study biological systems, with a particular interest in brain function, sleep and ageing.
+- **Machine Learning for Biomedical Signals**: Exploring how we can design AI methods around the inherent complexity of biomedical signals. I’m particularly interested in how these methods can learn at scale, generalise across populations and adapt to individual physiology. Related publication: [NeuroAtlas](https://arxiv.org/abs/2605.14698) (NeurIPS 2026).
+- **AI for Health and Clinical Translation**: Developing and evaluating AI methods for clinical diagnostics, digital biomarkers and personalised health monitoring. Related publication: [prospective study](https://doi.org/10.1093/clinchem/hvaf182) (_Clinical Chemistry_, 2026).
