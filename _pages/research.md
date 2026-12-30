@@ -14,17 +14,14 @@ description: >-
 
 ## AI for Neuroscience and Physiology {#neuroscience}
 
-The brain changes throughout life, and in many neurological diseases these changes begin long before symptoms appear. I want to understand them well enough to measure them: to tell healthy ageing apart from the early stages of disease, and to explain what drives the difference.
-
-Sleep is a particularly rich window into brain function. Over a single night, the brain moves through distinct states, each with its own rhythms, and an overnight EEG recording captures hours of this activity in a state that everyone goes through every night. Many of these rhythms change with age, which makes sleep EEG a natural place to look for functional markers of brain health.
+The brain changes as we age, and in many diseases these changes start years before the first symptoms. I want to find reliable ways to measure them. Sleep EEG is a promising place to look: it records hours of brain activity, and many of its rhythms change with age.
 
 Some of the questions I’m working on:
 
-- How does brain function change with healthy ageing, and how do these changes differ in neurodegenerative disease?
-- When a model’s estimate of someone’s “brain age” differs from their actual age, what does that gap reveal about the brain, and does it tell us more than age itself?
-- How can we combine data-driven learning with models grounded in physiology, so that the markers we find are interpretable and not only predictive?
+- How does brain function change with healthy ageing, and how is this different in disease?
+- Can we combine machine learning with models of physiology to find markers that we can also interpret?
 
-In my PhD, part of the [InSilicoHealth](https://insilicohealthproject.eu/doctoral-candidate/stylianos-mouslech/) network, I combine data-driven AI with physics-based models of the brain to better understand functional brain age, working towards earlier markers of neurological disease. Brain-age prediction is also one of the tasks in [NeuroAtlas](#signals), which looks at the brain-age gap rather than prediction error alone.
+In my PhD, part of the [InSilicoHealth](https://insilicohealthproject.eu/doctoral-candidate/stylianos-mouslech/) network, I combine AI with physics-based models of the brain to study functional brain age.
 
 ## Machine Learning for Biomedical Signals {#signals}
 
