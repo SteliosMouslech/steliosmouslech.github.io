@@ -16,6 +16,8 @@ description: >-
 
 The brain changes as we age, and in many diseases these changes start years before the first symptoms. I want to find reliable ways to measure them. Sleep EEG is a promising place to look: it records hours of brain activity, and many of its rhythms change with age.
 
+What we know about physiology shapes how I build and interpret machine learning models. I’m especially interested in whether the patterns these models pick up can give us new ideas about how the brain works, and how we might test those ideas.
+
 Some of the questions I’m working on:
 
 - How does brain function change with healthy ageing, and how is this different in disease?
