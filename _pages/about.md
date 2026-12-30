@@ -35,5 +35,5 @@ More broadly, I’m fascinated by how much we can learn about the human body fro
 ## Research interests
 
 - **AI for Neuroscience and Physiology**: Combining machine learning with our understanding of physiology to study biological systems, with a particular interest in brain function, sleep and ageing.
-- **Machine Learning for Biomedical Signals**: Exploring how we can design AI methods around the inherent complexity of biomedical signals. I’m particularly interested in how these methods can learn at scale, generalise across populations and adapt to individual physiology. Related publication: [NeuroAtlas](https://arxiv.org/abs/2605.14698) (NeurIPS 2026).
-- **AI for Health and Clinical Translation**: Developing and evaluating AI methods for clinical diagnostics, digital biomarkers and personalised health monitoring. Related publication: [prospective study](https://doi.org/10.1093/clinchem/hvaf182) (_Clinical Chemistry_, 2026).
+- **Machine Learning for Biomedical Signals**: Exploring how we can design AI methods around the inherent complexity of biomedical signals. I’m particularly interested in how these methods can learn at scale, generalise across populations and adapt to individual physiology.
+- **AI for Health and Clinical Translation**: Developing and evaluating AI methods for clinical diagnostics, digital biomarkers and personalised health monitoring.
