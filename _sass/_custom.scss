@@ -53,3 +53,15 @@ b {
   margin-left: 0.35rem;
   color: var(--global-theme-color);
 }
+
+// One-sentence research takeaway under each entry on the Publications page (field "takeaway" in
+// papers.bib, shown by _layouts/bib.liquid). Smaller and lighter than the title and authors.
+.publications .takeaway {
+  margin-top: 0.3rem;
+  font-size: 0.875rem;
+  color: #666; // the theme's light grey (#828282) is too faint on white for small text
+}
+
+html[data-theme="dark"] .publications .takeaway {
+  color: #a3a3a3;
+}

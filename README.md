@@ -120,12 +120,13 @@ al-folio v1.2 ships its layouts and styles as Ruby gems. These local files chang
 | `_layouts/about.liquid`        | The theme's homepage, with the icons under the photo and capitalised headings (News has no page of its own); name not in bold, with `nickname` from `_config.yml` |
 | `_includes/header.liquid`      | The theme's menu; a page with `redirect:` (the CV) links straight to its target; name not in bold                                                                 |
 | `_includes/projects.liquid`    | The theme's project card, with the GitHub icon next to the title                                                                                                  |
+| `_layouts/bib.liquid`          | The theme's publication entry, plus a one-sentence takeaway (bib field `takeaway`) on the Publications page only                                                  |
 | `assets/css/main.scss`         | The theme's stylesheet entry, plus one line that loads `_sass/_custom.scss`                                                                                       |
 | `_sass/_custom.scss`           | Your name in bold in author lists; smaller icons; publication figures in a 3/12 column (theme: 2/12) on screens 576 px and wider                                  |
 | `_pages/software.md`           | The theme's projects page, two cards per row                                                                                                                      |
 | `_plugins/bib_output_fixes.rb` | Keyboard-accessible "Bib" buttons; https arXiv links                                                                                                              |
 
-`.al-folio-overrides.yml` records which theme version `about.liquid` was checked against.
+`.al-folio-overrides.yml` records which theme version each of these files was checked against.
 
 To update the theme:
 

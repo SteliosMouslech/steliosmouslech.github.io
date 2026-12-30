@@ -368,6 +368,7 @@ filtered_bibtex_keywords:
     selected,
     slides,
     supp,
+    takeaway,
     video,
     website,
   ]
